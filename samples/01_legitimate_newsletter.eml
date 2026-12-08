@@ -1,0 +1,20 @@
+From: GitHub Support <notifications@github.com>
+To: developer@example.com
+Subject: [GitHub] Security advisory alert: Update available for dependency
+Date: Tue, 15 Aug 2026 09:30:00 +0000
+Message-ID: <git-alert-12345@github.com>
+Authentication-Results: mx.example.com; spf=pass (github.com); dkim=pass (github.com); dmarc=pass
+Content-Type: text/html; charset="UTF-8"
+
+<!DOCTYPE html>
+<html>
+<head><title>GitHub Security Alert</title></head>
+<body>
+  <h2>GitHub Security Alert</h2>
+  <p>Hello developer,</p>
+  <p>We detected a new security vulnerability in one of your repository dependencies. A patch is available in version 2.4.1.</p>
+  <p>You can review the details and dependabot pull request here:</p>
+  <p><a href="https://github.com/developer/my-project/security/advisories">https://github.com/developer/my-project/security/advisories</a></p>
+  <p>Thank you,<br>The GitHub Team</p>
+</body>
+</html>

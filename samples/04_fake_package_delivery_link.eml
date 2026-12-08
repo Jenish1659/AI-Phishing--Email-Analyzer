@@ -1,0 +1,18 @@
+From: DHL Express Delivery <tracking-update@dhl-package-alert-center.com>
+To: recipient@example.com
+Subject: DHL Notification: Your package delivery failed - Action required
+Date: Fri, 18 Aug 2026 16:45:00 +0000
+Content-Type: text/html; charset="UTF-8"
+
+<!DOCTYPE html>
+<html>
+<body>
+  <p>Dear Customer,</p>
+  <p>Your scheduled shipment #DHL-8492048 could not be delivered due to an incorrect destination address.</p>
+  <p>Please update your delivery address and pay the redelivery fee within 12 hours to prevent parcel return:</p>
+  <p>
+    <a href="http://198.51.100.42:8080/dhl/reschedule.php?id=83921">https://www.dhl.com/express/track-and-trace</a>
+  </p>
+  <p>Thank you for choosing DHL Express.</p>
+</body>
+</html>

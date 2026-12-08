@@ -1,0 +1,23 @@
+Received: from mail-relay-edge01.corp-inbound.net (unknown [192.0.2.45]) by mx.victim-corp.com with ESMTPS id 94819482 for <employee@victim-corp.com>; Sat, 19 Sep 2026 13:45:00 +0000
+Received: from mta-outbound.relay-phish.org (mta-outbound.relay-phish.org [198.51.100.77]) by mail-relay-edge01.corp-inbound.net with ESMTP id 83921831 for <employee@victim-corp.com>; Sat, 19 Sep 2026 13:44:48 +0000
+Received: from desktop-spoofer.local (unknown [10.240.12.8]) by mta-outbound.relay-phish.org with HTTP id 1029381; Sat, 19 Sep 2026 13:42:00 +0000
+From: Microsoft IT Security Helpdesk <admin-security@mfa-verify.xyz>
+To: employee@victim-corp.com
+Subject: ACTION REQUIRED: Update Your Microsoft Authenticator (MFA) Registration
+Date: Sat, 19 Sep 2026 13:45:00 +0000
+Content-Type: text/html; charset="UTF-8"
+
+<!DOCTYPE html>
+<html>
+<body style="font-family: sans-serif;">
+  <h2 style="color: #0078d4;">Microsoft Identity & Access Management</h2>
+  <p>Dear Corporate User,</p>
+  <p>Our security system detected that your <strong>Two-Factor Authentication (MFA)</strong> device configuration will expire in 24 hours.</p>
+  <p>To avoid account lockout, please scan the official Microsoft registration QR code below using your mobile camera or Authenticator app immediately:</p>
+  <div style="margin: 20px 0;">
+    <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACkAAAApCAAAAACNC18qAAABfUlEQVR4nMVVW44DMQiDqve/Mis/IGSqXe1fU2kmE4gB46RZ8c/xim96vvFIzSsiC/PCqyJrWeI9s0iYgq7cga+2xETPJJaAaC8jJi2D6ZHwSb7T4L9UBMwTUvMZxtRaY6GcyEQCx1ueHYhF86nZsYQK+EgUiwTeo6q0UpOpYnJZmReGMZtq/RpcnKVQWLsCiTgnWNzn/Gry3JkRRckSPk/YrgXxxbfNUkB0YaOQ8irBVZ3zjHwoBHgAusAWLa8OnmBlmfmV6FfK3Z4N11/oZcuk1KfBRBXYD66UHTVIv2brpOiYI6ZhK5bqQBALRw4F/QoTlCgp1752H3LcppLrWVu6UgnekpTEOR19FsRn67SNcdUOTXCVzDJXKj92360twTm4leNb4Kl5t9JaaYSS032HVBYPnA+J6E/led0hq6eO5ZbWqV3SYFcseZ6T6Vc87zopVA1n0VJUfHqCGqltDk/5lN53yH3epdTh875DuotWnM6oXe875K/x3X+EHwHLA08cnvhXAAAAAElFTkSuQmCC" alt="MFA Setup QR Code" width="200" height="200" style="border: 1px solid #ddd; padding: 8px;" />
+  </div>
+  <p>If you cannot scan the QR code, immediate suspension will take effect.</p>
+  <p>IT Identity Support Desk<br>Microsoft Corporate Services</p>
+</body>
+</html>
